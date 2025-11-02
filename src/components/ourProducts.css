@@ -1,0 +1,13 @@
+/* Ubah warna dan ukuran tombol panah Swiper */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #facc15 !important; /* kuning (Tailwind: yellow-400) */
+  width: 25px !important;
+  height: 25px !important;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 20px !important; /* kecilin ukuran ikon panah */
+  font-weight: bold;
+}
